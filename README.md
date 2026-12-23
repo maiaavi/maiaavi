@@ -1,56 +1,52 @@
-<h1 align="center">✨ Hi! I'm Victória Maia ✨</h1>
+<h1 align="center">✨ Oi! Eu sou a Victória Maia ✨</h1>
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/8wBCqZH60U8AAAAC/computer-cat.gif" width="200"/>
+  <img src="https://media1.tenor.com/m/8wBCqZH60U8AAAAC/computer-cat.gif" width="200" alt="Gatinho digitando no computador" />
 </p>
 
 <p align="center">
-  💻 Front-End Developer | React · TypeScript · Micro Frontend Architecture
+  <b>Desenvolvedora Full Stack na <a href="https://github.com/bonde-org">Bonde</a></b><br />
+    Da interface à <b>identity</b> e infraestrutura
 </p>
 
-##
+---
 
-<h3>👩‍💻 About me</h3> 
+### 👩‍💻 Sobre mim
 
-- 🎓 Bachelor's degree in **Information Technology**
-- 💻 Front-End Developer, working with **React, TypeScript, and Micro Frontend (MFE) architecture**
-- 🔍 Interested in front-end performance and accessibility best practices
+Comecei no front-end, com foco em responsividade, usabilidade e acessibilidade. Hoje trabalho de ponta a ponta na Bonde, uma plataforma de ativismo e mobilização social: interfaces, back-end, autenticação com Keycloak e infraestrutura na AWS e na Hetzner.
 
-##
+- 🔐 Foco atual em **identity**: login, cadastro e recuperação de senha
+- 🔍 Me importo com performance e fluxos claros para quem usa
+- 🎓 Formada em Tecnologia da Informação na UNIVESP
 
-<h3>🚀 Stack</h3> 
+### 🛠️ Trabalho em destaque
 
-<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-    <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-    <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-</div>
+**Bonde Auth** · Keycloak, Java, FreeMarker, Docker, GitHub Actions
 
-##
+- Reformulei a experiência de login, cadastro e redefinição de senha, das telas às extensões em Java por trás delas, com testes de integração
+- Ajustei o pipeline de CI para que os PRs parassem de publicar imagens Docker do Caddy sem necessidade
+  
+### 🚀 Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,materialui,nodejs,express,java,wordpress,docker,githubactions,aws" alt="React, Next.js, TypeScript, JavaScript, Material UI, Node.js, Express, Java, WordPress, Docker, GitHub Actions e AWS" />
+</p>
+  
+**Front-end:** React · Next.js · TypeScript · JavaScript · Material UI · TanStack Query · Micro Frontends · WordPress (temas) · Figma
 
-<!-- <h3>📊 GitHub Stats</h3>
+**Back-end:** Node.js · Express · Java (extensões do Keycloak) · WordPress (plugins)
+
+**Identity:** Keycloak
+
+**Infra:** Docker · GitHub Actions · AWS · Hetzner
+
+### 📊 Contribuições
 
 <p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=maiaavi&show_icons=true&theme=default" width="48%"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maiaavi&layout=compact&theme=default" width="48%"/>
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=maiaavi&theme=tokyonight&v=2" alt="Gráfico de contribuições da Victória no GitHub no último ano" /></p>
 
-## -->
+### 🌐 Onde me encontrar
 
-<h3>🌐 Where to find me</h3> 
+- 💼 [LinkedIn](https://www.linkedin.com/in/victoria-maia-18319b226/)
+- 💌 [vismaia3006@gmail.com](mailto:vismaia3006@gmail.com)
 
-- 💌 Email: [vismaia3006@gmail.com](mailto:vismaia3006@gmail.com)
-- 💼 LinkedIn: [Victória Maia](https://www.linkedin.com/in/victoria-maia-18319b226/)
-
-##
-
-<p align="center">
-  🌹 Thanks for visiting my profile :)
-</p>
+<p align="center">🌹 Obrigada pela visita :)</p>
